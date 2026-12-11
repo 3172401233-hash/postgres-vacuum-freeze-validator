@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "postgres-vacuum-freeze-validator"
+version = "0.1.0"
+description = "Deterministic validator for XID-safe vacuum freeze, failover fencing and replica feedback convergence"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Codex Task" }]
+dependencies = []
+
+[tool.setuptools]
+packages = ["postgres_vacuum_freeze_validator"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
